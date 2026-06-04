@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Contact Images Slider</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+    <style>
+        .contact-card {
+            text-align: center;
+            padding: 40px;
+            min-height: 300px;
+        }
+
+        .contact-card img {
+            border-radius: 50%;
+            width: 100px;
+            height: 100px;
+        }
+
+        .carousel-inner {
+            border: 1px solid #ccc;
+            background-color: #f8f8f8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2 class="text-center">Contact Images Slider</h2>
+
+        <div id="myCarousel" class="carousel slide" data-ride="carousel">
+
+            <!-- Dots -->
+            <ol class="carousel-indicators">
+                <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+                <li data-target="#myCarousel" data-slide-to="1"></li>
+                <li data-target="#myCarousel" data-slide-to="2"></li>
+                <li data-target="#myCarousel" data-slide-to="3"></li>
+            </ol>
+
+            <!-- Slides -->
+            <div class="carousel-inner">
+
+                <div class="item active">
+                    <div class="contact-card">
+                        <img src="https://ui-avatars.com/api/?name=RK&background=cccccc&color=555555">
+                        <h3>Ramesh Kumar</h3>
+                        <p>Engineer</p>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="contact-card">
+                        <img src="https://ui-avatars.com/api/?name=SS&background=cccccc&color=555555">
+                        <h3>Suresh Singh</h3>
+                        <p>Electrician</p>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="contact-card">
+                        <img src="https://ui-avatars.com/api/?name=AS&background=cccccc&color=555555">
+                        <h3>Aarav Sharma</h3>
+                        <p>Software Developer</p>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="contact-card">
+                        <img src="https://ui-avatars.com/api/?name=PV&background=cccccc&color=555555">
+                        <h3>Priya Verma</h3>
+                        <p>Graphic Designer</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Left Control -->
+            <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+                <span class="glyphicon glyphicon-chevron-left"></span>
+            </a>
+
+            <!-- Right Control -->
+            <a class="right carousel-control" href="#myCarousel" data-slide="next">
+                <span class="glyphicon glyphicon-chevron-right"></span>
+            </a>
+
+        </div>
+    </div>
+
+</body>
+
+</html>
